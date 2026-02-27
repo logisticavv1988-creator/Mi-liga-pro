@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liga Pro - Marcador en Vivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="bottom-nav">
+        <button onclick="showSection('tables')">📊 Tablas</button>
+        <button onclick="showSection('match')">🎮 Partido</button>
+        <button onclick="showSection('admin')">⚙️ Admin</button>
+    </nav>
+
+    <main id="app">
+        <section id="sec-tables" class="view">
+            <div class="card"><h2>🏆 Posiciones</h2><table id="pos-table"><thead><tr><th>Equipo</th><th>PJ</th><th>Pts</th></tr></thead><tbody></tbody></table></div>
+            <div class="card"><h2>⚽ Goleadores</h2><table id="goal-table"><thead><tr><th>Jugador</th><th>Goles</th></tr></thead><tbody></tbody></table></div>
+        </section>
+
+        <section id="sec-match" class="view" style="display:none">
+            <div class="score-card">
+                <div id="timer">00:00</div>
+                <div class="flex-score">
+                    <div><input type="text" id="h-name" value="LOCAL"><div id="h-score" class="number">0</div></div>
+                    <div>VS</div>
+                    <div><input type="text" id="a-name" value="VISITA"><div id="a-score" class="number">0</div></div>
+                </div>
+            </div>
+            <div class="card admin-only">
+                <select id="player-select"></select>
+                <button class="btn-goal" onclick="recordGoal()">⚽ GOL</button>
+            </div>
+            <button class="btn-finish admin-only" onclick="finalizeMatch()">TERMINAR PARTIDO</button>
+        </section>
+
+        <section id="sec-admin" class="view" style="display:none">
+            <div class="card">
+                <h3>Nuevo Jugador</h3>
+                <input type="text" id="new-player" placeholder="Nombre">
+                <input type="text" id="new-team" placeholder="Equipo">
+                <button class="btn-main" onclick="addPlayer()">Añadir</button>
+            </div>
+            <button class="btn-danger" onclick="clearData()">RESET TOTAL</button>
+        </section>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

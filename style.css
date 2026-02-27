@@ -1,0 +1,11 @@
+:root { --primary: #00ff88; --bg: #0b0f1a; --card: #161f32; --text: #ffffff; }
+body { background: var(--bg); color: var(--text); font-family: sans-serif; margin: 0; padding-bottom: 70px; text-align: center; }
+.bottom-nav { position: fixed; bottom: 0; width: 100%; background: #1c2539; display: flex; justify-content: space-around; padding: 15px 0; border-top: 2px solid var(--primary); }
+.bottom-nav button { background: transparent; border: none; color: white; font-weight: bold; }
+.card { background: var(--card); margin: 10px; padding: 15px; border-radius: 12px; }
+.score-card { background: #000; padding: 20px; border-bottom: 1px solid var(--primary); }
+.number { font-size: 4rem; color: var(--primary); font-weight: bold; }
+input, select { background: #242f47; border: 1px solid #334155; color: white; padding: 10px; border-radius: 5px; width: 90%; margin: 5px; }
+.btn-main, .btn-goal { background: var(--primary); color: #000; border: none; padding: 12px; border-radius: 8px; width: 100%; font-weight: bold; }
+table { width: 100%; margin-top: 10px; }
+td { padding: 8px; border-top: 1px solid #242f47; }
